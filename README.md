@@ -1,6 +1,6 @@
 # Hi there, I’m Claudio 👋
 
-I’m a software engineer based in Rome. I started my career in embedded systems, working with microcontrollers at KERR. 
+I’m a software engineer, currently based in Rome. I started my career in embedded systems, working with microcontrollers at KERR. 
 
 I then spent over four years as a .NET developer at Enghouse, where I worked on Elsbeth, an outbound calling platform for contact centers. testing, and documentation.
 
