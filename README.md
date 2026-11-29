@@ -1,4 +1,4 @@
-# Hi there, I’m Claudio 👋
+# Hi there, I’m Claudio.
 
 I’m a software engineer, currently based in Rome. 
 
